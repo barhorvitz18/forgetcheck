@@ -1,0 +1,6 @@
+work*/
+__pycache__/
+*.pyc
+.venv/
+envs/
+*_result.json
